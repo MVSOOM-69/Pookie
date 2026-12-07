@@ -4,43 +4,138 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <meta name="theme-color" content="#F5EBDD">
   <meta name="description" content="POOKIE — Little help. Big dreams. Supporting children's education through scholarships.">
 
   <title>POOKIE — Little Help. Big Dreams.</title>
 
-  <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-  <!-- Website content starts here -->
-  <div id="app">
-
-    <header id="site-header">
-      <!-- Navigation will go here -->
-    </header>
-
-    <main id="main-content">
-      <!-- Homepage sections will go here -->
-    </main>
-
-    <footer id="site-footer">
-      <!-- Footer will go here -->
-    </footer>
-
+  <div class="announcement-bar">
+    <p data-i18n="announcement">A little kindness goes a long way.</p>
   </div>
 
-  <!-- JavaScript -->
+  <header id="site-header">
+    <nav class="navbar container">
+
+      <a href="#home" class="brand" aria-label="POOKIE home">
+        <span class="brand-name">POOKIE</span><span class="brand-dot">.</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link" data-i18n="home">Home</a>
+        <a href="#story" class="nav-link" data-i18n="story">Our Story</a>
+        <a href="#purpose" class="nav-link" data-i18n="purpose">Our Purpose</a>
+        <a href="#impact" class="nav-link" data-i18n="impact">Our Impact</a>
+
+        <a href="#donate" class="mobile-donate" data-i18n="donate">
+          Support Us ↗
+        </a>
+      </div>
+
+      <div class="nav-actions">
+
+        <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language">
+          <span id="languageLabel">EN</span>
+          <span class="language-arrow">↗</span>
+        </button>
+
+        <a href="#donate" class="nav-donate" data-i18n="donate">
+          Support Us <span>↗</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home" class="placeholder-section">
+      <div class="container">
+        <p class="eyebrow">POOKIE — A LITTLE KINDNESS</p>
+        <h1>Little help.<br><em>Big dreams.</em></h1>
+        <p class="hero-placeholder" data-i18n="intro">
+          A small initiative supporting children's education through scholarships.
+        </p>
+        <a href="#donate" class="primary-button" data-i18n="donate">
+          Support Us ↗
+        </a>
+      </div>
+    </section>
+
+    <section id="story" class="simple-section">
+      <div class="container">
+        <p class="eyebrow">01 — THE BEGINNING</p>
+        <h2 data-i18n="storyTitle">Our Little Story</h2>
+        <p data-i18n="storyText">
+          Every meaningful journey begins with a little kindness.
+        </p>
+      </div>
+    </section>
+
+    <section id="purpose" class="simple-section">
+      <div class="container">
+        <p class="eyebrow">02 — WHY WE EXIST</p>
+        <h2 data-i18n="purposeTitle">A Chance to Dream</h2>
+        <p data-i18n="purposeText">
+          We aim to support children's educational journeys through scholarships.
+        </p>
+      </div>
+    </section>
+
+    <section id="impact" class="simple-section">
+      <div class="container">
+        <p class="eyebrow">03 — EVERY LITTLE STEP</p>
+        <h2 data-i18n="impactTitle">Little Contributions, Big Dreams</h2>
+        <p data-i18n="impactText">
+          Follow genuine updates about the support received and scholarships provided.
+        </p>
+      </div>
+    </section>
+
+    <section id="donate" class="donate-section">
+      <div class="container">
+        <p class="eyebrow">04 — BE PART OF IT</p>
+        <h2 data-i18n="donateTitle">Kindness Starts Somewhere.</h2>
+        <p data-i18n="donateText">
+          Your support can help make educational opportunities possible.
+        </p>
+        <a href="#contact" class="primary-button" data-i18n="contact">
+          Get in Touch ↗
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-inner">
+      <a href="#home" class="brand footer-brand">POOKIE<span class="brand-dot">.</span></a>
+      <p>Little help. Big dreams.</p>
+      <p class="footer-note">© 2026 POOKIE. All rights reserved.</p>
+    </div>
+  </footer>
+
   <script src="script.js"></script>
 
 </body>
