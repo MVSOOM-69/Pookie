@@ -90,16 +90,17 @@ const POOKIE = {
 
   },
 
-  init() {
-    this.setupMenu();
-    this.setupLanguage();
-    this.setupHeader();
-    this.setupNavigation();
-    this.setupAnchorLinks();
+init() {
+  this.setupMenu();
+  this.setupLanguage();
+  this.setupHeader();
+  this.setupNavigation();
+  this.setupAnchorLinks();
 
-    console.log("POOKIE is ready.");
-  },
+  this.setLanguage(this.state.language);
 
+  console.log("POOKIE is ready.");
+},
   setupMenu() {
     const toggle = document.getElementById("menuToggle");
     const links = document.getElementById("navLinks");
