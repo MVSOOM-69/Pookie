@@ -164,9 +164,16 @@ init() {
 
     const label = document.getElementById("languageLabel");
 
-    if (label) {
-      label.textContent = language.toUpperCase();
-    }
+    const otherLabel = document.getElementById("languageOther");
+
+if (label) {
+  label.textContent = language.toUpperCase();
+}
+
+if (otherLabel) {
+  otherLabel.textContent = language === "en" ? "TR" : "EN";
+}
+    
 
     document.querySelectorAll("[data-i18n]").forEach(element => {
       const key = element.dataset.i18n;
