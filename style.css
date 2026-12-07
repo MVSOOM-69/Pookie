@@ -1104,3 +1104,112 @@ footer {
     scroll-behavior: auto !important;
   }
 }
+
+/* ==========================================
+   POOKIE — LANGUAGE SWITCH
+========================================== */
+
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.language-active {
+  color: var(--terracotta);
+  font-weight: 800;
+}
+
+.language-divider,
+#languageOther {
+  color: var(--muted);
+}
+
+
+/* ==========================================
+   POOKIE — MINI GATE MENU
+========================================== */
+
+.menu-toggle {
+  width: 48px;
+  height: 48px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--sand);
+  border-radius: 50%;
+  background: var(--bone);
+  cursor: pointer;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.menu-toggle span {
+  position: absolute;
+  display: block;
+}
+
+.gate-roof {
+  width: 22px;
+  height: 10px;
+  top: 9px;
+  border-top: 3px solid var(--terracotta);
+  border-left: 3px solid var(--terracotta);
+  border-right: 3px solid var(--terracotta);
+  border-radius: 4px 4px 0 0;
+}
+
+.gate-door {
+  width: 9px;
+  height: 17px;
+  top: 20px;
+  border: 2px solid var(--terracotta);
+  border-bottom: 0;
+  border-radius: 5px 5px 0 0;
+  transform-origin: left center;
+  transition: transform 0.35s ease, border-color 0.3s ease;
+}
+
+.gate-door-left {
+  left: 14px;
+}
+
+.gate-door-right {
+  right: 14px;
+  transform-origin: right center;
+}
+
+.gate-ground {
+  width: 27px;
+  height: 2px;
+  top: 38px;
+  background: var(--terracotta);
+}
+
+/* Open gate */
+
+.menu-toggle.active {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+}
+
+.menu-toggle.active .gate-roof {
+  border-color: var(--bone);
+}
+
+.menu-toggle.active .gate-door {
+  border-color: var(--bone);
+}
+
+.menu-toggle.active .gate-door-left {
+  transform: perspective(30px) rotateY(-55deg);
+}
+
+.menu-toggle.active .gate-door-right {
+  transform: perspective(30px) rotateY(55deg);
+}
+
+.menu-toggle.active .gate-ground {
+  background: var(--bone);
+}
