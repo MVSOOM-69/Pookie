@@ -1,7 +1,7 @@
 
-/* =====================================
-   POOKIE — NAVIGATION INTERACTIONS
-===================================== */
+/* ==========================================
+   POOKIE — WEBSITE INTERACTIONS
+========================================== */
 
 const POOKIE = {
 
@@ -19,16 +19,35 @@ const POOKIE = {
       purpose: "Our Purpose",
       impact: "Our Impact",
       donate: "Support Us",
-      intro: "A small initiative supporting children's education through scholarships.",
-      storyTitle: "Our Little Story",
-      storyText: "Every meaningful journey begins with a little kindness.",
-      purposeTitle: "A Chance to Dream",
-      purposeText: "We aim to support children's educational journeys through scholarships.",
-      impactTitle: "Little Contributions, Big Dreams",
-      impactText: "Follow genuine updates about the support received and scholarships provided.",
-      donateTitle: "Kindness Starts Somewhere.",
-      donateText: "Your support can help make educational opportunities possible.",
-      contact: "Get in Touch"
+
+      heroEyebrow: "A LITTLE KINDNESS INITIATIVE",
+      heroTitle: "Little help.<br><em>Big dreams.</em>",
+      heroDescription: "Every child deserves the chance to learn, grow and dream. We're here to make a little difference, one scholarship at a time.",
+      heroButton: "Make a Difference",
+      discover: "Discover our story",
+      heroNote: "Small acts. Meaningful possibilities.",
+      artCaption: "A brighter tomorrow",
+      artLabelTop: "MADE WITH",
+      artLabelMain: "Kindness.",
+      heroBottom: "A LITTLE HELP CAN GO A LONG WAY",
+
+      storyTitle: "A little story<br><em>with a big heart.</em>",
+      storyText: "POOKIE began with a simple thought: small acts of kindness can help create meaningful opportunities.",
+      learnMore: "Learn more",
+
+      purposeTitle: "Every dream deserves<br><em>a chance to grow.</em>",
+      purposeText: "Our purpose is to support children's education through scholarships and thoughtful contributions.",
+
+      impactTitle: "Little contributions.<br><em>Big possibilities.</em>",
+      impactText: "We'll share genuine updates about contributions received and the educational support provided.",
+      impactCardTitle: "Every little bit matters.",
+      impactCardText: "Follow our journey and see how support is used.",
+
+      donateTitle: "Let's make room<br><em>for more dreams.</em>",
+      donateText: "Your kindness can help support a child's educational journey.",
+      contact: "Get in Touch",
+
+      footerTagline: "Little help. Big dreams."
     },
 
     tr: {
@@ -38,16 +57,35 @@ const POOKIE = {
       purpose: "Amacımız",
       impact: "Etkimiz",
       donate: "Destek Ol",
-      intro: "Burslar aracılığıyla çocukların eğitimini destekleyen küçük bir girişim.",
-      storyTitle: "Küçük Hikâyemiz",
-      storyText: "Her anlamlı yolculuk küçük bir iyilikle başlar.",
-      purposeTitle: "Hayal Kurma Fırsatı",
-      purposeText: "Burslarla çocukların eğitim yolculuklarını desteklemeyi amaçlıyoruz.",
-      impactTitle: "Küçük Katkılar, Büyük Hayaller",
-      impactText: "Alınan destekler ve sağlanan burslarla ilgili gerçek gelişmeleri takip edin.",
-      donateTitle: "İyilik Bir Yerden Başlar.",
-      donateText: "Desteğiniz eğitim fırsatlarının oluşmasına yardımcı olabilir.",
-      contact: "İletişime Geç"
+
+      heroEyebrow: "KÜÇÜK BİR İYİLİK GİRİŞİMİ",
+      heroTitle: "Küçük destekler.<br><em>Büyük hayaller.</em>",
+      heroDescription: "Her çocuk öğrenme, gelişme ve hayal kurma fırsatını hak eder. Her bursla küçük bir fark yaratmak için buradayız.",
+      heroButton: "Bir Fark Yarat",
+      discover: "Hikâyemizi keşfet",
+      heroNote: "Küçük adımlar. Anlamlı fırsatlar.",
+      artCaption: "Daha aydınlık bir yarın",
+      artLabelTop: "İYİLİKLE",
+      artLabelMain: "Hazırlandı.",
+      heroBottom: "KÜÇÜK BİR DESTEK BÜYÜK FARK YARATABİLİR",
+
+      storyTitle: "Küçük bir hikâye<br><em>büyük bir yürekle.</em>",
+      storyText: "POOKIE basit bir düşünceyle başladı: küçük iyilikler anlamlı fırsatlar oluşturmaya yardımcı olabilir.",
+      learnMore: "Daha fazlası",
+
+      purposeTitle: "Her hayal<br><em>bir şansı hak eder.</em>",
+      purposeText: "Amacımız, burslar ve anlamlı katkılar aracılığıyla çocukların eğitimini desteklemektir.",
+
+      impactTitle: "Küçük katkılar.<br><em>Büyük imkânlar.</em>",
+      impactText: "Alınan katkılar ve sağlanan eğitim desteği hakkında gerçek gelişmeleri paylaşacağız.",
+      impactCardTitle: "Her küçük katkı değerlidir.",
+      impactCardText: "Yolculuğumuzu takip edin ve desteğin nasıl kullanıldığını görün.",
+
+      donateTitle: "Daha fazla hayale<br><em>yer açalım.</em>",
+      donateText: "İyiliğiniz bir çocuğun eğitim yolculuğunu destekleyebilir.",
+      contact: "İletişime Geç",
+
+      footerTagline: "Küçük destekler. Büyük hayaller."
     }
 
   },
@@ -57,6 +95,9 @@ const POOKIE = {
     this.setupLanguage();
     this.setupHeader();
     this.setupNavigation();
+    this.setupAnchorLinks();
+
+    console.log("POOKIE is ready.");
   },
 
   setupMenu() {
@@ -95,6 +136,7 @@ const POOKIE = {
 
     links.classList.remove("open");
     toggle.classList.remove("active");
+
     toggle.setAttribute("aria-expanded", "false");
     toggle.setAttribute("aria-label", "Open navigation menu");
   },
@@ -130,17 +172,17 @@ const POOKIE = {
       const translation = this.translations[language][key];
 
       if (translation) {
-        element.textContent = translation;
+        element.innerHTML = translation;
       }
     });
+
+    this.closeMenu();
 
     document.dispatchEvent(
       new CustomEvent("pookie:languagechange", {
         detail: { language }
       })
     );
-
-    this.closeMenu();
   },
 
   setupHeader() {
@@ -163,7 +205,7 @@ const POOKIE = {
   },
 
   setupNavigation() {
-    document.querySelectorAll("#navLinks a, .mobile-donate").forEach(link => {
+    document.querySelectorAll("#navLinks a").forEach(link => {
       link.addEventListener("click", () => {
         this.closeMenu();
       });
@@ -174,12 +216,29 @@ const POOKIE = {
         this.closeMenu();
       }
     });
+  },
+
+  setupAnchorLinks() {
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener("click", event => {
+        const target = document.querySelector(link.getAttribute("href"));
+
+        if (!target) return;
+
+        event.preventDefault();
+
+        target.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+      });
+    });
   }
 
 };
 
 
-/* INITIALISE */
+/* INITIALISE WEBSITE */
 
 document.addEventListener("DOMContentLoaded", () => {
   POOKIE.init();
