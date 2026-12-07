@@ -11,6 +11,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
@@ -25,8 +26,8 @@
   <header id="site-header">
     <nav class="navbar container">
 
-      <a href="#home" class="brand" aria-label="POOKIE home">
-        <span class="brand-name">POOKIE</span><span class="brand-dot">.</span>
+      <a href="#home" class="brand">
+        POOKIE<span class="brand-dot">.</span>
       </a>
 
       <div class="nav-links" id="navLinks">
@@ -35,21 +36,16 @@
         <a href="#purpose" class="nav-link" data-i18n="purpose">Our Purpose</a>
         <a href="#impact" class="nav-link" data-i18n="impact">Our Impact</a>
 
-        <a href="#donate" class="mobile-donate" data-i18n="donate">
-          Support Us ↗
-        </a>
+        <a href="#donate" class="mobile-donate" data-i18n="donate">Support Us ↗</a>
       </div>
 
       <div class="nav-actions">
-
-        <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language">
+        <button class="language-switch" id="languageSwitch" type="button">
           <span id="languageLabel">EN</span>
-          <span class="language-arrow">↗</span>
+          <span>↗</span>
         </button>
 
-        <a href="#donate" class="nav-donate" data-i18n="donate">
-          Support Us <span>↗</span>
-        </a>
+        <a href="#donate" class="nav-donate" data-i18n="donate">Support Us ↗</a>
 
         <button
           class="menu-toggle"
@@ -62,7 +58,6 @@
           <span></span>
           <span></span>
         </button>
-
       </div>
 
     </nav>
@@ -70,71 +65,239 @@
 
   <main>
 
-    <section id="home" class="placeholder-section">
-      <div class="container">
-        <p class="eyebrow">POOKIE — A LITTLE KINDNESS</p>
-        <h1>Little help.<br><em>Big dreams.</em></h1>
-        <p class="hero-placeholder" data-i18n="intro">
-          A small initiative supporting children's education through scholarships.
-        </p>
-        <a href="#donate" class="primary-button" data-i18n="donate">
-          Support Us ↗
-        </a>
+    <!-- HERO SECTION -->
+
+    <section id="home" class="hero">
+
+      <div class="hero-decorations" aria-hidden="true">
+        <span class="float-item flower flower-one">✿</span>
+        <span class="float-item star star-one">✳</span>
+        <span class="float-item heart heart-one">♡</span>
+        <span class="float-item star star-two">✦</span>
+        <span class="float-item flower flower-two">✿</span>
+        <span class="float-item sparkle sparkle-one">✧</span>
+        <span class="float-item heart heart-two">♥</span>
+        <span class="float-item sparkle sparkle-two">✧</span>
+      </div>
+
+      <div class="hero-inner container">
+
+        <div class="hero-content">
+
+          <div class="hero-eyebrow">
+            <span class="eyebrow-line"></span>
+            <span data-i18n="heroEyebrow">A LITTLE KINDNESS INITIATIVE</span>
+          </div>
+
+          <h1 data-i18n="heroTitle">
+            Little help.<br>
+            <em>Big dreams.</em>
+          </h1>
+
+          <p class="hero-description" data-i18n="heroDescription">
+            Every child deserves the chance to learn, grow and dream.
+            We're here to make a little difference, one scholarship at a time.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#donate" class="primary-button">
+              <span data-i18n="heroButton">Make a Difference</span>
+              <span class="button-arrow">↗</span>
+            </a>
+
+            <a href="#story" class="text-button">
+              <span data-i18n="discover">Discover our story</span>
+              <span>↓</span>
+            </a>
+          </div>
+
+          <div class="hero-note">
+            <span class="note-symbol">✳</span>
+            <span data-i18n="heroNote">Small acts. Meaningful possibilities.</span>
+          </div>
+
+        </div>
+
+        <!-- ILLUSTRATION COMPOSITION -->
+
+        <div class="hero-art" aria-label="Decorative illustration">
+
+          <div class="art-background"></div>
+
+          <div class="art-circle circle-back"></div>
+          <div class="art-circle circle-front"></div>
+
+          <div class="art-paper">
+            <div class="paper-top">
+              <span>POOKIE</span>
+              <span>✳</span>
+            </div>
+
+            <div class="paper-drawing">
+              <div class="sun-drawing"></div>
+              <div class="book-drawing">
+                <div class="book-left"></div>
+                <div class="book-right"></div>
+              </div>
+              <div class="book-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="paper-caption">
+              <span data-i18n="artCaption">A brighter tomorrow</span>
+              <span>♡</span>
+            </div>
+          </div>
+
+          <div class="art-sticker sticker-sun">☼</div>
+          <div class="art-sticker sticker-flower">✿</div>
+          <div class="art-sticker sticker-star">✳</div>
+
+          <div class="art-label">
+            <span class="art-label-top" data-i18n="artLabelTop">MADE WITH</span>
+            <span class="art-label-main" data-i18n="artLabelMain">Kindness.</span>
+          </div>
+
+          <div class="art-small-heart">♥</div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>POOKIE — 2026</span>
+        <span data-i18n="heroBottom">A LITTLE HELP CAN GO A LONG WAY</span>
+      </div>
+
+    </section>
+
+
+    <!-- STORY -->
+
+    <section id="story" class="content-section story-section">
+      <div class="container section-grid">
+
+        <div class="section-heading">
+          <p class="eyebrow">01 — THE BEGINNING</p>
+          <h2 data-i18n="storyTitle">A little story<br><em>with a big heart.</em></h2>
+        </div>
+
+        <div class="section-description">
+          <p data-i18n="storyText">
+            POOKIE began with a simple thought: small acts of kindness
+            can help create meaningful opportunities.
+          </p>
+          <a href="#purpose" class="text-button">
+            <span data-i18n="learnMore">Learn more</span> ↗
+          </a>
+        </div>
+
       </div>
     </section>
 
-    <section id="story" class="simple-section">
-      <div class="container">
-        <p class="eyebrow">01 — THE BEGINNING</p>
-        <h2 data-i18n="storyTitle">Our Little Story</h2>
-        <p data-i18n="storyText">
-          Every meaningful journey begins with a little kindness.
-        </p>
-      </div>
-    </section>
 
-    <section id="purpose" class="simple-section">
-      <div class="container">
+    <!-- PURPOSE -->
+
+    <section id="purpose" class="content-section purpose-section">
+      <div class="container purpose-inner">
+
         <p class="eyebrow">02 — WHY WE EXIST</p>
-        <h2 data-i18n="purposeTitle">A Chance to Dream</h2>
+
+        <h2 data-i18n="purposeTitle">
+          Every dream deserves<br>
+          <em>a chance to grow.</em>
+        </h2>
+
         <p data-i18n="purposeText">
-          We aim to support children's educational journeys through scholarships.
+          Our purpose is to support children's education through
+          scholarships and thoughtful contributions.
         </p>
+
+        <div class="purpose-decoration" aria-hidden="true">✿</div>
+
       </div>
     </section>
 
-    <section id="impact" class="simple-section">
+
+    <!-- IMPACT -->
+
+    <section id="impact" class="content-section impact-section">
       <div class="container">
-        <p class="eyebrow">03 — EVERY LITTLE STEP</p>
-        <h2 data-i18n="impactTitle">Little Contributions, Big Dreams</h2>
-        <p data-i18n="impactText">
-          Follow genuine updates about the support received and scholarships provided.
-        </p>
+
+        <div class="impact-heading">
+          <p class="eyebrow">03 — EVERY LITTLE STEP</p>
+          <h2 data-i18n="impactTitle">
+            Little contributions.<br>
+            <em>Big possibilities.</em>
+          </h2>
+          <p data-i18n="impactText">
+            We'll share genuine updates about contributions received
+            and the educational support provided.
+          </p>
+        </div>
+
+        <div class="impact-card">
+          <span class="impact-symbol">✳</span>
+          <h3 data-i18n="impactCardTitle">Every little bit matters.</h3>
+          <p data-i18n="impactCardText">
+            Follow our journey and see how support is used.
+          </p>
+        </div>
+
       </div>
     </section>
+
+
+    <!-- DONATE -->
 
     <section id="donate" class="donate-section">
-      <div class="container">
+      <div class="container donate-inner">
+
+        <span class="donate-decoration">✿</span>
+
         <p class="eyebrow">04 — BE PART OF IT</p>
-        <h2 data-i18n="donateTitle">Kindness Starts Somewhere.</h2>
+
+        <h2 data-i18n="donateTitle">
+          Let's make room<br>
+          <em>for more dreams.</em>
+        </h2>
+
         <p data-i18n="donateText">
-          Your support can help make educational opportunities possible.
+          Your kindness can help support a child's educational journey.
         </p>
-        <a href="#contact" class="primary-button" data-i18n="contact">
-          Get in Touch ↗
+
+        <a href="#contact" class="primary-button">
+          <span data-i18n="contact">Get in Touch</span>
+          <span>↗</span>
         </a>
+
       </div>
     </section>
 
   </main>
 
+
+  <!-- FOOTER -->
+
   <footer id="contact">
     <div class="container footer-inner">
-      <a href="#home" class="brand footer-brand">POOKIE<span class="brand-dot">.</span></a>
-      <p>Little help. Big dreams.</p>
-      <p class="footer-note">© 2026 POOKIE. All rights reserved.</p>
+
+      <a href="#home" class="brand footer-brand">
+        POOKIE<span class="brand-dot">.</span>
+      </a>
+
+      <p data-i18n="footerTagline">Little help. Big dreams.</p>
+
+      <p class="footer-note">
+        © 2026 POOKIE. All rights reserved.
+      </p>
+
     </div>
   </footer>
+
 
   <script src="script.js"></script>
 
